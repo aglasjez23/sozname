@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Style Audio Graph",
+  "description": "An interactive, force-directed graph application inspired by Obsidian. Features audio playback, lyrics visualization, drag-and-drop nodes, dark mode, and an editor to map out connections and songs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
